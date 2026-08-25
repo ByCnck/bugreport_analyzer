@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+bugreports
+
+# macOS 系统文件
+.DS_Store
+
+# WorkBuddy 本地记忆 / 身份（含个人信息，不入库）
+.workbuddy/
+
+# 生成的报告样例（非源码，由工具运行产出）
+电池健康分析报告*.html
+电池健康分析报告*.md
